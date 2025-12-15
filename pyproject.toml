@@ -1,0 +1,11 @@
+[project]
+name = "youtube-viral-finder"
+version = "0.1.0"
+description = "AI-powered tool to find viral clips from YouTube videos."
+requires-python = ">=3.11"
+dependencies = [
+    "youtube-transcript-api",
+    "openai",
+    "ipython",
+    "jupyter",
+]
